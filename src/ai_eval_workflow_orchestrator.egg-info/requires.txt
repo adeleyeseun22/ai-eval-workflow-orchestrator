@@ -1,9 +1,0 @@
-sqlmodel
-typer
-rich
-pydantic
-
-[dev]
-pytest
-ruff
-mypy
