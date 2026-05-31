@@ -1,0 +1,22 @@
+Metadata-Version: 2.4
+Name: ai-eval-workflow-orchestrator
+Version: 0.1.0
+Summary: Python workflow orchestration system for AI evaluation and data processing jobs.
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: sqlmodel
+Requires-Dist: typer
+Requires-Dist: rich
+Requires-Dist: pydantic
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
+Requires-Dist: ruff; extra == "dev"
+Requires-Dist: mypy; extra == "dev"
+
+# AI Evaluation Workflow Orchestrator
+
+A Python workflow orchestration system for scheduling, running, retrying, and tracking AI evaluation and data processing jobs.
+
+This project demonstrates production-style Python engineering for AI infrastructure workflows, including job creation, state tracking, retry handling, SQLite persistence, and summary reporting.
+
+More details will be added as the project develops.
