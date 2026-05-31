@@ -1,3 +1,5 @@
+![Python CI](https://github.com/adeleyeseun22/ai-eval-workflow-orchestrator/actions/workflows/ci.yml/badge.svg)
+
 # AI Evaluation Workflow Orchestrator
 
 A Python workflow orchestration system for scheduling, running, retrying, and tracking AI evaluation and data processing jobs.
